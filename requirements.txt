@@ -1,0 +1,15 @@
+# Enterprise QA Skill 依赖清单
+
+# Python 版本要求
+python>=3.10
+
+# 所有依赖均为 Python 标准库，无需额外安装：
+# - sqlite3   (数据库操作)
+# - json      (数据序列化)
+# - os, sys   (系统操作)
+# - re        (正则匹配)
+# - collections (倒排索引)
+# - pathlib   (路径处理)
+
+# 可选开发依赖（仅运行测试时需要）
+# pytest>=7.0

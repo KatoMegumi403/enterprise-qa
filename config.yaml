@@ -1,0 +1,21 @@
+# Enterprise QA Skill 配置文件
+
+# 数据库配置
+database:
+  type: sqlite
+  path: ./enterprise.db
+
+# 知识库配置
+knowledge_base:
+  root_path: ./knowledge
+
+# 时区设置
+timezone: Asia/Shanghai
+
+# 当前日期 (用于日期计算)
+current_date: 2026-03-27
+
+# 查询限制
+limits:
+  max_rows: 500
+  kb_search_top_k: 10
